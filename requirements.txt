@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pymupdf
+rapidocr-onnxruntime
+scikit-learn
+transformers
+torch
